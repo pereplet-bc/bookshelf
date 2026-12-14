@@ -53,7 +53,7 @@ try {
   const me = await fetch(`https://api.telegram.org/bot${token}/getMe`, {signal:AbortSignal.timeout(15000)}).then(response=>response.json());
   if (!me.ok || me.result?.username?.toLowerCase() !== expectedBot) throw new Error('This token does not belong to @pereplet_bc_bot.');
   const webhookSecret = randomBytes(32).toString('hex');
-  const origins = new Set(['http://127.0.0.1:4173','http://localhost:4173','http://127.0.0.1:4174','http://localhost:4174','http://127.0.0.1:4175','http://localhost:4175','http://127.0.0.1:4176','http://localhost:4176']);
+  const origins = new Set(['https://pereplet-bc.github.io','http://127.0.0.1:4173','http://localhost:4173','http://127.0.0.1:4174','http://localhost:4174','http://127.0.0.1:4175','http://localhost:4175','http://127.0.0.1:4176','http://localhost:4176']);
   for (const addresses of Object.values(networkInterfaces())) for (const address of addresses || []) {
     if (address.family === 'IPv4' && !address.internal) for (const port of [4173,4174,4175,4176]) origins.add(`http://${address.address}:${port}`);
   }

@@ -4,7 +4,10 @@ import { createClient } from 'npm:@supabase/supabase-js@2';
 import { UUID, HEX_SECRET, randomHex, hash, otp, equalSecret, telegramStart, privateTelegramSender, validVerification } from './protocol.mjs';
 
 const env = name => Deno.env.get(name) || '';
-const origins = new Set(env('BOOKSHELF_ALLOWED_ORIGINS').split(',').map(value => value.trim()).filter(Boolean));
+const origins = new Set([
+  'https://pereplet-bc.github.io',
+  ...env('BOOKSHELF_ALLOWED_ORIGINS').split(',').map(value => value.trim()).filter(Boolean),
+]);
 const botName = env('TELEGRAM_BOT_USERNAME').replace(/^@/, '');
 const botToken = env('TELEGRAM_BOT_TOKEN');
 const webhookSecret = env('TELEGRAM_WEBHOOK_SECRET');
