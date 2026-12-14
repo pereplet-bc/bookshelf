@@ -1,0 +1,27 @@
+{
+  "name": "pereplet-bookshelf-v1",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1 --port 4176 --strictPort",
+    "build": "vite build",
+    "preview": "vite preview --host 127.0.0.1 --port 4176 --strictPort",
+    "test": "vitest run",
+    "pwa:icons": "node scripts/generate-pwa-icons.mjs"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "2.120.0",
+    "lucide-react": "^1.90.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "react-router-dom": "7.18.7"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "6.3.1",
+    "sharp": "^0.35.6",
+    "vite": "8.4.2",
+    "vite-plugin-pwa": "^2.0.0",
+    "vitest": "5.1.2"
+  }
+}

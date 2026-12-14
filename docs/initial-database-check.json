@@ -1,0 +1,13 @@
+[
+  {
+    "installation": {
+      "users": 0,
+      "profiles": 0,
+      "books": 0,
+      "public_tables_rls": true,
+      "realtime_tables": 7,
+      "private_avatar_bucket": true,
+      "admin_bootstrap": true
+    }
+  }
+]

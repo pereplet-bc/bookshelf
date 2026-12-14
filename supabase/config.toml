@@ -1,0 +1,7 @@
+project_id = "pereplet-bookshelf-v1"
+
+[functions.telegram-auth]
+verify_jwt = false
+
+[auth]
+enable_anonymous_sign_ins = true

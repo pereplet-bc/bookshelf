@@ -1,0 +1,18 @@
+{
+  "frontend": {
+    "http_status": 200
+  },
+  "version": {
+    "version": "1.0.0"
+  },
+  "telegram": {
+    "configured": true,
+    "bot_username": "pereplet_bc_bot",
+    "telegram_ok": true,
+    "webhook_configured": true,
+    "webhook_matches": true,
+    "pending_updates": 0,
+    "delivery_error_present": false,
+    "delivery_error_http_status": null
+  }
+}
