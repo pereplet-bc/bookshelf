@@ -1327,9 +1327,9 @@ dialog.app-dialog.confirmation-dialog.standard-padding { padding:var(--dialog-pa
 .registration-preview-notice.is-approved h3 { font-size:14px; margin-bottom:4px; }
 .card-admin-statuses { display:flex; flex-wrap:wrap; gap:6px; padding:8px 0; }
 /* Holiday pickup is distinct from ordinary neighbourhoods. */
-.book-card .card-details .pickup-location { position:relative; background:#246b40; color:#fff; padding:3px 18px 3px 8px; font-family:"Comic Sans MS","Comic Sans",cursive; font-weight:600; -webkit-text-stroke:3px #be2c39; paint-order:stroke fill; }
-.pickup-hat { position:absolute; top:-13px; right:-5px; width:26px; height:22px; transform:rotate(13deg); pointer-events:none; }
-.pickup-hat > svg { display:block; width:100%; height:100%; }
+.book-card .card-details .pickup-location { position:relative; background:#cde5b3; color:#fff; padding:3px 18px 3px 8px; font-family:"Comic Sans MS","Comic Sans",cursive; font-weight:600; -webkit-text-stroke:4px HotPink; paint-order:stroke fill; }
+.pickup-tree { position:absolute; top:-13px; right:-5px; width:20.8px; height:20.8px; pointer-events:none; }
+.pickup-tree > svg { display:block; width:100%; height:100%; }
 .catalog-toolbar-start { gap:8px; }
 /* Select and disclosure chevrons share size and right inset. */
 :root { --field-chevron-size:16px; --field-chevron-inset:16px; }
