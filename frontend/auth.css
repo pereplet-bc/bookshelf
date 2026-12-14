@@ -1327,9 +1327,23 @@ dialog.app-dialog.confirmation-dialog.standard-padding { padding:var(--dialog-pa
 .registration-preview-notice.is-approved h3 { font-size:14px; margin-bottom:4px; }
 .card-admin-statuses { display:flex; flex-wrap:wrap; gap:6px; padding:8px 0; }
 /* Holiday pickup is distinct from ordinary neighbourhoods. */
-.book-card .card-details .pickup-location { position:relative; background:#cde5b3; color:#fff; padding:3px 18px 3px 8px; font-family:"Comic Sans MS","Comic Sans",cursive; font-weight:600; -webkit-text-stroke:4px HotPink; paint-order:stroke fill; }
+.book-card .card-details .pickup-location { position:relative; background:#cde5b3; color:#c65d89; padding:3px 18px 3px 8px; font-family:var(--font-family-base); font-size:14px; font-weight:500; border:0; -webkit-text-stroke:0; }
 .pickup-tree { position:absolute; top:-13px; right:-5px; width:20.8px; height:20.8px; pointer-events:none; }
 .pickup-tree > svg { display:block; width:100%; height:100%; }
+.pickup-tree circle { animation:pickup-bauble-colors 10s step-end infinite; }
+.pickup-tree circle:nth-child(2) { animation-delay:-2s; }
+.pickup-tree circle:nth-child(3) { animation-delay:-4s; }
+.pickup-tree circle:nth-child(4) { animation-delay:-6s; }
+.pickup-tree circle:nth-child(5) { animation-delay:-8s; }
+@keyframes pickup-bauble-colors {
+  0%, 100% { fill:#ffd700; }
+  20% { fill:#ff5252; }
+  40% { fill:#6dd5ff; }
+  60% { fill:#ff9f43; }
+  80% { fill:#c084fc; }
+}
+:root[data-motion="reduced"] .pickup-tree circle { animation:none; }
+
 .catalog-toolbar-start { gap:8px; }
 /* Select and disclosure chevrons share size and right inset. */
 :root { --field-chevron-size:16px; --field-chevron-inset:16px; }
